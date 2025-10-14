@@ -29,7 +29,7 @@ Jetson Xavier NX or AGX + SHT3x sensor (I²C) Sensor SHT3x (e.g., SHT30, SHT31),
 * Yocto Base: Poky distribution 
 * BSP Layer: meta-tegra (https://github.com/OE4T/meta-tegra)
 
-Yocto Repository will be hosted at (https://github.com/yarammg/final-project-yarammg)
+Yocto Repository will be hosted at (https://github.com/yarammg/final-project-assignmnent-yarammg)
 
 ## Team project members:
 Yarammg (Software Developer)
