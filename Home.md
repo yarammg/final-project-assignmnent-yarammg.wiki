@@ -35,4 +35,4 @@ Yocto Repository will be hosted at (https://github.com/yarammg/final-project-ass
 Yarammg (Software Developer)
 
 ## Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/yarammg/projects/2/views/1
