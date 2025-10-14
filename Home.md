@@ -2,7 +2,7 @@
 
 ## Overview
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ea5601fe-a80b-4a6d-a632-9e83bcc20b98" />
+<img width="1024" height="960" alt="image" src="https://github.com/user-attachments/assets/ea5601fe-a80b-4a6d-a632-9e83bcc20b98" />
 
 
 The project builds a small Linux system that runs on an NVIDIA Jetson board (like the Xavier NX).
@@ -31,8 +31,8 @@ Jetson Xavier NX or AGX + SHT3x sensor (I²C) Sensor SHT3x (e.g., SHT30, SHT31),
 
 Yocto Repository will be hosted at (https://github.com/yarammg/final-project-yarammg)
 
-Team project members:
+## Team project members:
 Yarammg (Software Developer)
 
-Schedule Page
+## Schedule Page
 TBD: Include link to shared schedule wiki page below.
