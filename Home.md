@@ -45,7 +45,7 @@ NA
 Yocto Repository will be hosted at (https://github.com/yarammg/final-project-assignmnent-yarammg)
 
 ## Team project members:
-Yarammg (Software Developer)
+Yarammg (https://github.com/yarammg)
 
 ## Schedule Page
 https://github.com/users/yarammg/projects/2/views/1
